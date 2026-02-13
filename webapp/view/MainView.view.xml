@@ -1,0 +1,111 @@
+<mvc:View controllerName="com.training.exer4martinez.controller.MainView"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core">
+    <Page id="page" title="{i18n>title}" floatingFooter="true">
+        <VBox id="idvBox" class="sapUiSmallMargin">
+            <f:SimpleForm id="idSimpleForm"
+                editable="true"
+                layout="ResponsiveGridLayout" 
+                title="Details" 
+                labelSpanXL="3" 
+                labelSpanL="3" 
+                labelSpanM="3" 
+                labelSpanS="12" 
+                adjustLabelSpan="false" 
+                emptySpanXL="4" 
+                emptySpanL="4" 
+                emptySpanM="4" 
+                emptySpanS="0" 
+                columnsXL="1" 
+                columnsL="1" 
+                columnsM="1" 
+                singleContainerFullSize="false">
+                <f:content>
+                    <Label id="idLblFName" text="{i18n>firstNameLbl}" />
+                    <Input id="idInptFName" value="" />
+
+                    <Label id="idLblLName" text="{i18n>lastNameLbl}" />
+                    <Input id="idInptLName" value="" />
+                    
+                    <Label id="idLblMOP" text="{i18n>modeOfPaymentLbl}" />
+                    <Select id="idSelMOP" forceSelection="false" change="onChangeMOP">
+                        <items>                          
+                            <core:Item id="idItmCOD"   text="{i18n>mopCashOnDelivery}"  key="COD" />
+                            <core:Item id="idItmCC"    text="{i18n>mopCreditCard}"      key="CC" />
+                            <core:Item id="idItmGCash" text="{i18n>mopGCash}"           key="GCASH" />
+                        </items>
+                    </Select>
+                    <Label id="idLblPhone" text="{i18n>mobileNumberLbl}" visible="false"/>
+                    <Input id="idInputPhone" value="" visible="false"/>
+                    <Label id="idLblCard" text="{i18n>creditNumberLbl}" visible="false"/>
+                    <Input id="idInputCard" value="" visible="false"/>
+                </f:content>
+            </f:SimpleForm>
+
+            <f:SimpleForm id="_IDGenSimpleForm" >
+                <f:content>
+                    <core:Fragment fragmentName="com.training.exer4martinez.fragment.ShoppingCart" type="XML" />
+                </f:content>
+            </f:SimpleForm>
+            
+            <!-- table code for exercise 4 -->
+            <!-- <Table id="idTableSCart" inset="false">
+                <headerToolbar>
+                    <OverflowToolbar id="idOFT">
+                        <content>
+                            <Title id="idTableTitleSCart" text="{i18n>shoppingCartTitle}"/>
+                            <Button
+                                id="idBtnAddItems"
+                                icon="sap-icon://cart-4"
+                                tooltip="{i18n>addToCartTooltip}"
+                                press="onAddItem"/>
+                        </content>
+                    </OverflowToolbar>
+                </headerToolbar>    
+                
+                <columns>
+                    <Column id="idCol1">
+                        <Text id="idColText1" text="{i18n>colItem}" />
+                    </Column>
+                    <Column id="idCol2">
+                        <Text id="idColText2" text="{i18n>colQuantity}" />
+                    </Column>
+                    <Column id="idCol3">
+                        <Text id="idColText3" text="{i18n>colPrice}" />
+                    </Column>
+                </columns>
+
+                <items>
+                <ColumnListItem id="idColListItem1" vAlign="Middle">
+                    <cells>
+                        <Text id="idText1" text="{i18n>itemIphone14}" />
+                        <Text id="idText2" text="{i18n>qtyTwo}" />
+                        <Text id="idText3" text="{i18n>price2000}" />
+                    </cells>
+                </ColumnListItem>
+
+                <ColumnListItem id="idColListItem2" vAlign="Middle">
+                    <cells>
+                        <Text id="idText4" text="{i18n>itemLvSpeedy}" />
+                        <Text id="idText5" text="{i18n>qtyOne}" />
+                        <Text id="idText6" text="{i18n>price14000}" />
+                    </cells>
+                </ColumnListItem>
+                </items>
+            </Table> -->
+            
+        </VBox>
+        <footer>
+            <OverflowToolbar id="idOFTFooter">
+                <ToolbarSpacer id="idTSpacerFooter"/>
+                <Button 
+                id="idBtnCheckout" 
+                text="{i18n>checkOutLbl}"
+                tooltip="{i18n>checkOutTooltip}" 
+                press="onPressCheckout"/>
+            </OverflowToolbar>
+        </footer>
+    </Page>
+</mvc:View>

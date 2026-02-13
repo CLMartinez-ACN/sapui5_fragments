@@ -1,0 +1,23 @@
+{
+  "generationParameters": {
+    "generationDate": "Sun Feb 01 2026 13:48:25 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "None",
+    "metadataFilename": "",
+    "serviceUrl": "N/A",
+    "appName": "exer4_martinez",
+    "appTitle": "View and Controller Exercise",
+    "appDescription": "View and Controller Exercise",
+    "appNamespace": "com.training",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.144.0",
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": false,
+    "generatorVersion": "1.20.1",
+    "template": "Basic",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
